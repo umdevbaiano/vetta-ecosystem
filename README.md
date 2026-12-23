@@ -196,13 +196,6 @@ My public repositories ([@umdevbaiano](https://github.com/umdevbaiano)):
 
 A self-hosted video platform (upload, adaptive HLS, embeddable player and dashboard), Docker-based deployments on Coolify, and Cloudflare for DNS and edge protection.
 
-```mermaid
-flowchart LR
-    V[Vetta Hub] --> P["Digital products<br/>Modo Caverna app · Afilia Dark · DarkSystem<br/>Darkgram · Darktube · Vexio<br/>A Quebra da Matrix · Central Caverna"]
-    V --> T["Trybe<br/>(marketing)"]
-    P --> I["Infrastructure<br/>Coolify + Docker + Cloudflare"]
-```
-
 ## Screenshots
 
 All data in the system screenshots is masked or blurred: names, e-mails, handles, values, numbers, avatars and anything that could identify a person. Only the interface is shown.
