@@ -219,8 +219,8 @@ All data in the system screenshots is masked or blurred: names, e-mails, handles
 
 | | |
 |---|---|
-| ![Ela Arch Design website hero](images/ela-hero.png) | ![DarkSystem profiles page with masked data](images/darksystem-perfis.png) |
-| **Ela Arch Design**: hero of the public website we built. | **DarkSystem**: social profiles managed by the team (data masked). |
+| ![Website developed by Vetta for a Trybe traffic client (Ela Arch Design)](images/ela-hero.png) | ![DarkSystem profiles page with masked data](images/darksystem-perfis.png) |
+| **Ela Arch Design**: website developed by Vetta for a Trybe traffic client (Ela Arch Design). *Site desenvolvido pela Vetta para uma cliente de tráfego da Trybe (Ela Arch Design).* | **DarkSystem**: social profiles managed by the team (data masked). |
 | ![Afilia Dark product showcase with masked values](images/afiliadark-produtos.png) | ![Modo Caverna admin users dashboard with masked numbers](images/modocaverna-usuarios.png) |
 | **Afilia Dark**: product showcase for affiliates (prices and commissions masked). | **Modo Caverna**: admin dashboard for app users and subscriptions (numbers masked). |
 
@@ -230,9 +230,7 @@ All data in the system screenshots is masked or blurred: names, e-mails, handles
 
 **Results.** **R$ 320k invested in ads** and **more than R$ 1M in revenue**, across 6 clients in direct response, food delivery and architecture.
 
-## Client work
-
-- **Ela Arch Design** (architect Emmelyn Lopes): we built the website [elaarquitetura.com.br](https://elaarquitetura.com.br/). Traffic results are in [Trybe: traffic management](#trybe-traffic-management).
+**Traffic client: Ela Arch Design.** Architect Emmelyn Lopes's studio is a Trybe traffic management client. As an extra, Vetta also developed her website, [elaarquitetura.com.br](https://elaarquitetura.com.br/).
 
 ## Resumo em português
 
@@ -261,13 +259,14 @@ Construímos e operamos de ponta a ponta:
 - **Ferramentas internas**: central comercial e gestão de leads do time de vendas; por lidarem com dados do negócio, ficam fora desta vitrine.
 - **Projetos pessoais e open source** do Samuel: auto-stack-monitor, project-maia, homelab-network, ASP-Software (Maia), culto-app, SGC, SistemaContabil e o site vetta-hub (tabela acima).
 - **Trybe**: vertical de marketing digital em validação (ver [Trybe: gestão de tráfego](#trybe-gestão-de-tráfego)).
-- **Clientes**: site [elaarquitetura.com.br](https://elaarquitetura.com.br/) para a Ela Arch Design (Emmelyn Lopes). Resultados de tráfego na seção [Trybe: gestão de tráfego](#trybe-gestão-de-tráfego).
 
 ### Trybe: gestão de tráfego
 
 **O que é.** Vertical de marketing digital da Vetta Hub, em validação: captação de conteúdo, edição, gestão de tráfego e impulsionamento de resultados, com um time de 3 pessoas (copywriter, filmmaker e gestor de tráfego).
 
 **Resultados.** **R$ 320 mil investidos** em anúncios e **mais de R$ 1 milhão em faturamento**, em 6 clientes de direct response, delivery e arquitetura.
+
+**Cliente de tráfego: Ela Arch Design.** O escritório da arquiteta Emmelyn Lopes é cliente de gestão de tráfego da Trybe. Como extra, a Vetta também desenvolveu o site dela, [elaarquitetura.com.br](https://elaarquitetura.com.br/).
 
 As capturas de tela acima têm todos os dados mascarados. Números lidos nos painéis administrativos em 22/12/2026; Darkgram e Darktube informados pelo Samuel.
 
