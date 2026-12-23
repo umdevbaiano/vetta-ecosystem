@@ -219,18 +219,22 @@ All data in the system screenshots is masked or blurred: names, e-mails, handles
 
 | | |
 |---|---|
-| ![Website developed by Vetta for a Trybe traffic client (Ela Arch Design)](images/ela-hero.png) | ![DarkSystem profiles page with masked data](images/darksystem-perfis.png) |
-| **Ela Arch Design**: website developed by Vetta for a Trybe traffic client (Ela Arch Design). *Site desenvolvido pela Vetta para uma cliente de tráfego da Trybe (Ela Arch Design).* | **DarkSystem**: social profiles managed by the team (data masked). |
+| ![Website developed by Vetta for a traffic client (Ela Arch Design)](images/ela-hero.png) | ![DarkSystem profiles page with masked data](images/darksystem-perfis.png) |
+| **Ela Arch Design**: website developed by Vetta for a traffic client (Ela Arch Design). *Site desenvolvido pela Vetta para uma cliente de tráfego (Ela Arch Design).* | **DarkSystem**: social profiles managed by the team (data masked). |
 | ![Afilia Dark product showcase with masked values](images/afiliadark-produtos.png) | ![Modo Caverna admin users dashboard with masked numbers](images/modocaverna-usuarios.png) |
 | **Afilia Dark**: product showcase for affiliates (prices and commissions masked). | **Modo Caverna**: admin dashboard for app users and subscriptions (numbers masked). |
 
-## Trybe: traffic management
+## Traffic management (Vetta Hub / Sideral ADS)
 
-**What it is.** Vetta Hub's digital marketing vertical, in validation: content capture, editing, traffic management and results boosting, run by a team of 3 (copywriter, filmmaker and traffic manager).
+**What it is.** Samuel's paid traffic management work for clients at Vetta Hub / Sideral ADS.
 
 **Results.** **R$ 320k invested in ads** and **more than R$ 1M in revenue**, across 6 clients in direct response, food delivery and architecture.
 
-**Traffic client: Ela Arch Design.** Architect Emmelyn Lopes's studio is a Trybe traffic management client. As an extra, Vetta also developed her website, [elaarquitetura.com.br](https://elaarquitetura.com.br/).
+**Traffic client: Ela Arch Design.** Architect Emmelyn Lopes's studio is a Vetta Hub / Sideral ADS traffic client. As an extra, Vetta also developed her website, [elaarquitetura.com.br](https://elaarquitetura.com.br/).
+
+## Trybe (in validation)
+
+Vetta Hub's digital marketing vertical, now in validation: content capture, editing, traffic management and results boosting, with a team of 3 (copywriter, filmmaker and traffic manager). It grows out of the traffic management experience at Vetta Hub / Sideral ADS; the clients and results above are not Trybe's.
 
 ## Resumo em português
 
@@ -258,15 +262,15 @@ Construímos e operamos de ponta a ponta:
 - **Espelho Mágico**: sala interna de compartilhamento de tela, sem login, via WebRTC, feita a partir do Screego (GPL-3.0). Em uso pelo time.
 - **Ferramentas internas**: central comercial e gestão de leads do time de vendas; por lidarem com dados do negócio, ficam fora desta vitrine.
 - **Projetos pessoais e open source** do Samuel: auto-stack-monitor, project-maia, homelab-network, ASP-Software (Maia), culto-app, SGC, SistemaContabil e o site vetta-hub (tabela acima).
-- **Trybe**: vertical de marketing digital em validação (ver [Trybe: gestão de tráfego](#trybe-gestão-de-tráfego)).
+- **Trybe**: vertical de marketing digital em validação (captação de conteúdo, edição, gestão de tráfego e impulsionamento de resultados), que nasce da experiência de gestão de tráfego da Vetta Hub / Sideral ADS.
 
-### Trybe: gestão de tráfego
+### Gestão de tráfego (Vetta Hub / Sideral ADS)
 
-**O que é.** Vertical de marketing digital da Vetta Hub, em validação: captação de conteúdo, edição, gestão de tráfego e impulsionamento de resultados, com um time de 3 pessoas (copywriter, filmmaker e gestor de tráfego).
+**O que é.** Trabalho de gestão de tráfego pago do Samuel para clientes na Vetta Hub / Sideral ADS.
 
 **Resultados.** **R$ 320 mil investidos** em anúncios e **mais de R$ 1 milhão em faturamento**, em 6 clientes de direct response, delivery e arquitetura.
 
-**Cliente de tráfego: Ela Arch Design.** O escritório da arquiteta Emmelyn Lopes é cliente de gestão de tráfego da Trybe. Como extra, a Vetta também desenvolveu o site dela, [elaarquitetura.com.br](https://elaarquitetura.com.br/).
+**Cliente de tráfego: Ela Arch Design.** O escritório da arquiteta Emmelyn Lopes é cliente de tráfego da Vetta Hub / Sideral ADS. Como extra, a Vetta também desenvolveu o site dela, [elaarquitetura.com.br](https://elaarquitetura.com.br/).
 
 As capturas de tela acima têm todos os dados mascarados. Números lidos nos painéis administrativos em 22/12/2026; Darkgram e Darktube informados pelo Samuel.
 
