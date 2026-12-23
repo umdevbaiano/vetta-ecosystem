@@ -1,8 +1,20 @@
 # Vetta Hub ecosystem
 
-[Vetta Hub](https://www.vettahub.com.br/) is a small software house from Bahia, Brazil: **a team of 3 developers plus the founder, Samuel Miranda**, with its own development ecosystem. We design, build and operate the products below end to end, from backend and mobile to infrastructure and deployment.
+[Vetta Hub](https://www.vettahub.com.br/) is a small software house from Bahia, Brazil: **a multidisciplinary team of 8 people led by the founder, Samuel Miranda, plus 3 marketing people from Trybe**, with its own development ecosystem. We design, build and operate the products below end to end, from backend and mobile to infrastructure and deployment.
 
 This repository is a public overview. It holds **no product source code**: the code is private and belongs to the products' owners.
+
+## Team
+
+A multidisciplinary team of 8 people at Vetta Hub, plus 3 marketing people at Trybe: 11 in total.
+
+| Area | Roles |
+|---|---|
+| Leadership | 1 CEO and CTO |
+| Engineering | 1 Tech Lead, 2 mid-level developers, 1 infrastructure engineer, 1 QA |
+| Design | 1 designer (UX/UI and front-end) |
+| Administration | 1 administrative assistant (finance) |
+| Trybe (marketing, shared team) | 1 copywriter, 1 filmmaker, 1 traffic manager |
 
 ## Products at a glance
 
@@ -209,23 +221,31 @@ All data in the system screenshots is masked or blurred: names, e-mails, handles
 |---|---|
 | ![Ela Arch Design website hero](images/ela-hero.png) | ![DarkSystem profiles page with masked data](images/darksystem-perfis.png) |
 | **Ela Arch Design**: hero of the public website we built. | **DarkSystem**: social profiles managed by the team (data masked). |
-| ![DarkSystem metrics dashboard with masked numbers](images/darksystem-metricas.png) | ![Afilia Dark product showcase with masked values](images/afiliadark-produtos.png) |
-| **DarkSystem**: metrics dashboard (numbers and names masked). | **Afilia Dark**: product showcase for affiliates (prices and commissions masked). |
-| ![Modo Caverna admin users dashboard with masked numbers](images/modocaverna-usuarios.png) | |
-| **Modo Caverna**: admin dashboard for app users and subscriptions (numbers masked). | |
+| ![Afilia Dark product showcase with masked values](images/afiliadark-produtos.png) | ![Modo Caverna admin users dashboard with masked numbers](images/modocaverna-usuarios.png) |
+| **Afilia Dark**: product showcase for affiliates (prices and commissions masked). | **Modo Caverna**: admin dashboard for app users and subscriptions (numbers masked). |
 
-## Trybe (in validation)
+## Trybe: traffic management
 
-Trybe is a digital marketing vertical we are validating: content capture, editing, traffic management and results boosting.
+**What it is.** Vetta Hub's digital marketing vertical, in validation: content capture, editing, traffic management and results boosting, run by a team of 3 (copywriter, filmmaker and traffic manager).
+
+**Results.** **R$ 320k invested in ads** and **more than R$ 1M in revenue**, across 6 clients in direct response, food delivery and architecture.
 
 ## Client work
 
-- **Ela Arch Design** (architect Emmelyn Lopes): we built [elaarquitetura.com.br](https://elaarquitetura.com.br/) for this traffic-management client.
-- Traffic management results across our clients: **R$ 320k invested in ads** and **more than R$ 1M in revenue**.
+- **Ela Arch Design** (architect Emmelyn Lopes): we built the website [elaarquitetura.com.br](https://elaarquitetura.com.br/). Traffic results are in [Trybe: traffic management](#trybe-traffic-management).
 
 ## Resumo em português
 
-A [Vetta Hub](https://www.vettahub.com.br/) é uma software house baiana com **3 desenvolvedores mais o fundador, Samuel Miranda**, e um ecossistema próprio de desenvolvimento. Construímos e operamos de ponta a ponta:
+A [Vetta Hub](https://www.vettahub.com.br/) é uma software house baiana com **uma equipe multidisciplinar de 8 pessoas liderada pelo fundador, Samuel Miranda, mais 3 pessoas de marketing na Trybe**, e um ecossistema próprio de desenvolvimento.
+
+**Equipe** (11 pessoas):
+- Liderança: 1 CEO e CTO.
+- Engenharia: 1 Tech Lead, 2 Devs Pleno, 1 infraestrutura, 1 QA.
+- Design: 1 Designer (UX/UI e front-end).
+- Administrativo: 1 assistente administrativo (financeiro).
+- Trybe (marketing, time compartilhado): 1 copywriter, 1 filmmaker, 1 gestor de tráfego.
+
+Construímos e operamos de ponta a ponta:
 
 - **App Modo Caverna**: app mobile por assinatura do programa Modo Caverna (cursos, comunidade, desafios e gamificação de hábitos). A conta nasce na compra; o app tem push, assinatura na loja e três idiomas. **32 mil+ usuários cadastrados**, **6,4 mil+ assinantes ativos**, cerca de 2 mil ativos nos últimos 30 dias. Flutter no mobile, API em Fastify + TypeScript com PostgreSQL, Redis e filas, admin em Next.js, tudo em Docker no Coolify. Comercializado e em produção.
 - **Afilia Dark**: hub de afiliados com login único pelo DarkCreator, aulas, vitrine de produtos, materiais, canais e planos Basic e Premium, tudo editável pelo admin. **107 afiliados ativos**. Hono + React, SQLite, Docker, Coolify, Cloudflare. Comercializado e em produção.
@@ -240,8 +260,14 @@ A [Vetta Hub](https://www.vettahub.com.br/) é uma software house baiana com **3
 - **Espelho Mágico**: sala interna de compartilhamento de tela, sem login, via WebRTC, feita a partir do Screego (GPL-3.0). Em uso pelo time.
 - **Ferramentas internas**: central comercial e gestão de leads do time de vendas; por lidarem com dados do negócio, ficam fora desta vitrine.
 - **Projetos pessoais e open source** do Samuel: auto-stack-monitor, project-maia, homelab-network, ASP-Software (Maia), culto-app, SGC, SistemaContabil e o site vetta-hub (tabela acima).
-- **Trybe**: vertical de marketing digital em validação (captação de conteúdo, edição, gestão de tráfego e potencialização de resultados).
-- **Clientes**: site [elaarquitetura.com.br](https://elaarquitetura.com.br/) para a Ela Arch Design (Emmelyn Lopes). Em gestão de tráfego: **R$ 320 mil investidos** e **mais de R$ 1 milhão em faturamento**.
+- **Trybe**: vertical de marketing digital em validação (ver [Trybe: gestão de tráfego](#trybe-gestão-de-tráfego)).
+- **Clientes**: site [elaarquitetura.com.br](https://elaarquitetura.com.br/) para a Ela Arch Design (Emmelyn Lopes). Resultados de tráfego na seção [Trybe: gestão de tráfego](#trybe-gestão-de-tráfego).
+
+### Trybe: gestão de tráfego
+
+**O que é.** Vertical de marketing digital da Vetta Hub, em validação: captação de conteúdo, edição, gestão de tráfego e impulsionamento de resultados, com um time de 3 pessoas (copywriter, filmmaker e gestor de tráfego).
+
+**Resultados.** **R$ 320 mil investidos** em anúncios e **mais de R$ 1 milhão em faturamento**, em 6 clientes de direct response, delivery e arquitetura.
 
 As capturas de tela acima têm todos os dados mascarados. Números lidos nos painéis administrativos em 22/12/2026; Darkgram e Darktube informados pelo Samuel.
 
