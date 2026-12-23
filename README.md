@@ -10,10 +10,10 @@ Numbers were read from each product's own admin panel on **December 22, 2026**, 
 
 | Product | What it is | Who it is for | Users | Stage |
 |---|---|---|---|---|
-| **Modo Caverna app** | Subscription mobile app for the Modo Caverna self-development program | Members of the program | **32,000+ registered**, **6,400+ active subscribers**, about 2,000 active in the last 30 days | In production (iOS and Android) |
-| **Afilia Dark** | Affiliate hub with lessons, a product showcase and materials | Digital-product affiliates | **107 active affiliates** | In production |
-| **DarkSystem** | Content-operations platform for a creator team | Admins, managers and creators | **12 internal users** running **12 social profiles** with about **2.5M combined followers** | In production (internal) |
-| **Darkgram** | Instagram content, education and growth platform | Instagram creators and marketers | **4,000+ users** | In production |
+| **Modo Caverna app** | Subscription mobile app for the Modo Caverna self-development program | Members of the program | **32,000+ registered**, **6,400+ active subscribers**, about 2,000 active in the last 30 days | Commercialized, in production (iOS and Android) |
+| **Afilia Dark** | Affiliate hub with lessons, a product showcase and materials | Digital-product affiliates | **107 active affiliates** | Commercialized, in production |
+| **DarkSystem** | Content-operations platform for a creator team | Admins, managers and creators | **12 internal users** running **12 social profiles** with about **2.5M combined followers** | In production (runs our own operation) |
+| **Darkgram** | Instagram content, education and growth platform | Instagram creators and marketers | **4,000+ users** | Commercialized, in production |
 | **Darktube** | Automated posting agent for YouTube (Shorts and posts) | YouTube channel owners | About **20 internal users** | Development and validation |
 
 ## The products in detail
@@ -34,7 +34,7 @@ Numbers were read from each product's own admin panel on **December 22, 2026**, 
 - Admin panel: Next.js with Radix/shadcn, a rich text editor and dashboards for users and engagement.
 - Everything runs in Docker containers on a self-hosted PaaS (Coolify).
 
-**Stage.** In production on iOS and Android (version 6.x).
+**Stage.** Commercialized and in production on iOS and Android (version 6.x).
 
 ### Afilia Dark
 
@@ -48,7 +48,7 @@ Numbers were read from each product's own admin panel on **December 22, 2026**, 
 
 **Stack and infrastructure (high level).** Hono (Node.js) API, React + Vite + Tailwind frontend, SQLite on a persistent volume, Docker, Coolify, Cloudflare in front.
 
-**Stage.** In production.
+**Stage.** Commercialized and in production.
 
 ### DarkSystem
 
@@ -66,7 +66,7 @@ Numbers were read from each product's own admin panel on **December 22, 2026**, 
 
 **Stack and infrastructure (high level).** Express + TypeScript, PostgreSQL, scheduled jobs, WebSockets and web push, browser automation, programmatic video rendering, AI integration, image processing. Docker containers deployed on Coolify.
 
-**Stage.** In production (internal use).
+**Stage.** In production, running the content operation of our own creator team.
 
 ### Darkgram
 
@@ -89,7 +89,7 @@ Numbers were read from each product's own admin panel on **December 22, 2026**, 
 - Infrastructure: object storage and CDN on Cloudflare R2, transactional email, OpenTelemetry tracing, OpenAPI docs, realtime updates (SSE/WebSocket). Video runs on our self-hosted HLS platform.
 - Frontends: Next.js with React Query and shadcn for both the user platform and the admin panel.
 
-**Stage.** In production.
+**Stage.** Commercialized and in production.
 
 ### Darktube
 
@@ -105,6 +105,81 @@ Numbers were read from each product's own admin panel on **December 22, 2026**, 
 
 **Stage.** In development and validation, tested by our internal team. The goal is to validate it first and then sell it.
 
+### Vexio
+
+**What it is.** A self-hosted video platform built to compete with VSL video players such as VTurb: hosting, playback and delivery of videos for sales pages (VSL), courses and funnels.
+
+**How it works.** A video is uploaded through a resumable upload, a media worker processes it into adaptive HLS in several qualities (with loudness normalization, which helps VSLs and courses), and an edge layer delivers it with an embeddable player or a plain HLS link. Teams work in organizations with members, roles and API keys, and receive webhooks when a video is ready. The roadmap adds copy protection (signed playback, encryption, viewer sessions) and deeper analytics.
+
+**Who it is for.** Digital-product businesses, course creators and marketers who sell with video.
+
+**Stack and infrastructure (high level).** TypeScript monorepo (Turborepo, pnpm): Fastify API, tus upload service, FFmpeg media worker, OpenResty edge, web panel and player packages, PostgreSQL with Prisma, Redis-compatible queues, S3-compatible object storage, self-hosted observability (Prometheus, Grafana, Loki). Docker in development and production.
+
+**Stage.** In development, built in phases.
+
+### A Quebra da Matrix
+
+**What it is.** A members area with courses, live broadcasts, a forum, a job marketplace and a benefits club.
+
+**How it works.** Members follow courses and lessons, watch lives and recordings, take part in a community with seasons, missions and prizes, apply to listings in the marketplace, join mentorship programs and use partner benefits. The admin side covers content, community moderation, support with AI, plans and subscriptions synced by checkout webhooks, and a commercial CRM.
+
+**Who it is for.** Members of the A Quebra da Matrix program.
+
+**Stack and infrastructure (high level).** Same foundation as Darkgram: Fastify 5 + TypeScript, PostgreSQL 17 with Prisma, Redis and BullMQ, self-hosted auth with signed JWTs and role-based permissions, Cloudflare R2 storage, Next.js member platform and admin panel.
+
+### Central Caverna
+
+**What it is.** The web platform of the Modo Caverna program, where members organize their routine.
+
+**How it works.** In one place, members use goals, tasks with a productivity flow (pomodoro), rituals and reminders, notes, a calendar with Google Calendar sync, meals, workouts, personal finances, a knowledge library, courses, the Cave Challenge, a community and a refer-a-friend program.
+
+**Who it is for.** Members of the Modo Caverna program.
+
+**Stack and infrastructure (high level).** Fastify + TypeScript API with PostgreSQL and Prisma, Redis cache and sessions, object storage, Next.js member platform and admin dashboard, Docker.
+
+### DarkCreator.IA extension
+
+**What it is.** A Chrome extension that creates comics and short animated stories ("novelinhas") in 2D or 3D, scene by scene, for social profiles.
+
+**How it works.** The user tells the story (or pastes a script), the extension splits it into scenes, generates each scene with the user's own characters and, if wanted, turns it into a short video. An approval queue lets the user pick the best option per scene, and built-in video and comic editors handle cuts, speed, transitions, automatic subtitles and branding. It drives the AI tools the user is already signed in to in Chrome.
+
+**Who it is for.** Content creators with a DarkCreator.IA plan that includes the extension.
+
+**Stack and infrastructure (high level).** Chrome Manifest V3 extension in plain JavaScript, local storage in the browser, sync with the DarkCreator.IA account.
+
+### Quiz funnels
+
+**What they are.** Interactive quiz funnels for Modo Caverna and Darkgram that qualify visitors and lead them to the right offer, plus a visual quiz builder (pages, media, music per page, free positioning and layers).
+
+**Stack and infrastructure (high level).** Next.js + React + TypeScript with Tailwind, typed API clients generated from OpenAPI, end-to-end tests with Playwright, Docker.
+
+### Espelho Mágico
+
+**What it is.** An internal screen-sharing room: open the site and you are in, no login and no room setup. Anyone in the room can share their screen with good quality and low delay (WebRTC, browser to browser).
+
+**Stack and infrastructure (high level).** Based on the open-source Screego (GPL-3.0) with a single room, no login, a Portuguese interface and a new visual identity. Go server, React interface, TURN relay, Docker.
+
+**Stage.** In use by our team.
+
+### Internal tools
+
+We also build internal tools for the commercial team of the ecosystem (sales hub and lead management). They handle business data, so we keep them out of this overview.
+
+## Open-source and personal projects
+
+Public repositories by Samuel Miranda ([@umdevbaiano](https://github.com/umdevbaiano)):
+
+| Project | What it does | Stack |
+|---|---|---|
+| [auto-stack-monitor](https://github.com/umdevbaiano/auto-stack-monitor) | Zabbix 7 + Grafana + Telegram alerts in one command, with a setup wizard and API-driven configuration | Docker Compose, Zabbix, Grafana, Python, Bash |
+| [project-maia](https://github.com/umdevbaiano/project-maia) | AI workspace for law firms: chat grounded in the firm's documents, cases, deadlines and document generation | FastAPI, React, MongoDB, ChromaDB, Gemini |
+| [homelab-network](https://github.com/umdevbaiano/homelab-network) | MikroTik core for a home lab: load balancing over four WAN links and isolated VLANs | RouterOS v7 |
+| [ASP-Software](https://github.com/umdevbaiano/ASP-Software) | Maia, a personal AI agent that acts on the PC, Google Calendar, web search and local files through function calling | Python, Gemini |
+| [culto-app](https://github.com/umdevbaiano/culto-app) | Church service management with WhatsApp automation: member sign-up by QR code, scheduled messages, attendance history and statistics | Python, Docker |
+| [SGC](https://github.com/umdevbaiano/SGC) | Club management system (members and finances) with a REST backend and a native Flutter frontend | Dart, Flutter |
+| [SistemaContabil](https://github.com/umdevbaiano/SistemaContabil) | Console calculator for Brazilian business taxes: MEI, Simples Nacional, Lucro Presumido and Lucro Real | Java |
+| [vetta-hub](https://github.com/umdevbaiano/vetta-hub) | The Vetta Hub corporate website | Next.js, Node.js, PostgreSQL |
+
 ## Shared building blocks
 
 A self-hosted video platform (upload, adaptive HLS, embeddable player and dashboard), Docker-based deployments on Coolify, and Cloudflare for DNS and edge protection.
@@ -116,6 +191,9 @@ flowchart LR
     V --> DS[DarkSystem]
     V --> DG[Darkgram]
     V --> DT[Darktube]
+    V --> VE[Vexio]
+    V --> QM[A Quebra da Matrix]
+    V --> CC[Central Caverna]
     V --> T[Trybe]
     AD -- SSO --> DC[DarkCreator tools]
     DG --> VX[Self-hosted video platform]
@@ -143,19 +221,27 @@ Trybe is a digital marketing vertical we are validating: content capture, editin
 ## Client work
 
 - **Ela Arch Design** (architect Emmelyn Lopes): we built [elaarquitetura.com.br](https://elaarquitetura.com.br/) for this traffic-management client.
-- Traffic management results across our clients: **R$ 320k invested in ads**, **more than R$ 1M in revenue**, **ROAS 11**.
+- Traffic management results across our clients: **R$ 320k invested in ads** and **more than R$ 1M in revenue**.
 
 ## Resumo em português
 
 A [Vetta Hub](https://www.vettahub.com.br/) é uma software house baiana com **3 desenvolvedores mais o fundador, Samuel Miranda**, e um ecossistema próprio de desenvolvimento. Construímos e operamos de ponta a ponta:
 
-- **App Modo Caverna**: app mobile por assinatura do programa Modo Caverna (cursos, comunidade, desafios e gamificação de hábitos). A conta nasce na compra; o app tem push, assinatura na loja e três idiomas. **32 mil+ usuários cadastrados**, **6,4 mil+ assinantes ativos**, cerca de 2 mil ativos nos últimos 30 dias. Flutter no mobile, API em Fastify + TypeScript com PostgreSQL, Redis e filas, admin em Next.js, tudo em Docker no Coolify. Em produção.
-- **Afilia Dark**: hub de afiliados com login único pelo DarkCreator, aulas, vitrine de produtos, materiais, canais e planos Basic e Premium, tudo editável pelo admin. **107 afiliados ativos**. Hono + React, SQLite, Docker, Coolify, Cloudflare. Em produção.
-- **DarkSystem**: plataforma de operação de conteúdo de um time de criadores: cronograma, aprovação e publicação automática, métricas pelas APIs oficiais, pontos e ranking, notificações e painéis de vendas por canal. **12 usuários internos**, **12 perfis sociais** com cerca de **2,5 milhões de seguidores** somados. Express + TypeScript, PostgreSQL, Docker, Coolify. Em produção (uso interno).
-- **Darkgram**: plataforma de conteúdo, educação e crescimento no Instagram: cursos, comunidade com temporadas e missões, lives, marketplace de freelas, benefícios, ferramentas de perfil e carrossel, chats com IA e suporte. **Mais de 4 mil usuários** (fonte: Samuel). Fastify + TypeScript, PostgreSQL, Redis, filas, Next.js, vídeo em plataforma HLS própria. Em produção.
+- **App Modo Caverna**: app mobile por assinatura do programa Modo Caverna (cursos, comunidade, desafios e gamificação de hábitos). A conta nasce na compra; o app tem push, assinatura na loja e três idiomas. **32 mil+ usuários cadastrados**, **6,4 mil+ assinantes ativos**, cerca de 2 mil ativos nos últimos 30 dias. Flutter no mobile, API em Fastify + TypeScript com PostgreSQL, Redis e filas, admin em Next.js, tudo em Docker no Coolify. Comercializado e em produção.
+- **Afilia Dark**: hub de afiliados com login único pelo DarkCreator, aulas, vitrine de produtos, materiais, canais e planos Basic e Premium, tudo editável pelo admin. **107 afiliados ativos**. Hono + React, SQLite, Docker, Coolify, Cloudflare. Comercializado e em produção.
+- **DarkSystem**: plataforma de operação de conteúdo de um time de criadores: cronograma, aprovação e publicação automática, métricas pelas APIs oficiais, pontos e ranking, notificações e painéis de vendas por canal. **12 usuários internos**, **12 perfis sociais** com cerca de **2,5 milhões de seguidores** somados. Express + TypeScript, PostgreSQL, Docker, Coolify. Em produção, na operação do nosso próprio time.
+- **Darkgram**: plataforma de conteúdo, educação e crescimento no Instagram: cursos, comunidade com temporadas e missões, lives, marketplace de freelas, benefícios, ferramentas de perfil e carrossel, chats com IA e suporte. **Mais de 4 mil usuários** (fonte: Samuel). Fastify + TypeScript, PostgreSQL, Redis, filas, Next.js, vídeo em plataforma HLS própria. Comercializado e em produção.
 - **Darktube**: agente de postagens automáticas no YouTube (Shorts e posts). Em **fase de desenvolvimento e validação**, em teste com a equipe interna, com cerca de **20 usuários internos**; a meta é validar para depois comercializar (fonte: Samuel).
+- **Vexio**: plataforma de vídeo self-hosted para concorrer com a VTurb: hospedagem, player e entrega de vídeos para VSL, cursos e funis, com upload retomável, HLS adaptativo, player embutível, organizações e API keys. Proteção contra cópia e analytics no roadmap. Monorepo TypeScript (Fastify, worker FFmpeg, edge OpenResty, PostgreSQL, filas, storage S3). Em desenvolvimento, por fases.
+- **A Quebra da Matrix**: área de membros com cursos, lives, fórum, mercado de trabalho, programas de mentoria e clube de benefícios. Mesma base do Darkgram (Fastify + TypeScript, PostgreSQL, Redis, Next.js).
+- **Central Caverna**: plataforma web do Modo Caverna para organizar a rotina: metas, tarefas com pomodoro, rituais, anotações, agenda com Google Agenda, refeições, treinos, finanças pessoais, cursos, Desafio Caverna e comunidade. API Fastify + TypeScript, PostgreSQL, Next.js.
+- **Extensão DarkCreator.IA**: extensão do Chrome que cria quadrinhos e novelinhas 2D ou 3D cena por cena, com fila de aprovação e editores de vídeo e de quadrinho. Para assinantes da DarkCreator.IA com plano que inclui a extensão.
+- **Funis de quiz**: quizzes interativos do Modo Caverna e do Darkgram, mais um construtor visual de quiz. Next.js + TypeScript, testes com Playwright.
+- **Espelho Mágico**: sala interna de compartilhamento de tela, sem login, via WebRTC, feita a partir do Screego (GPL-3.0). Em uso pelo time.
+- **Ferramentas internas**: central comercial e gestão de leads do time de vendas; por lidarem com dados do negócio, ficam fora desta vitrine.
+- **Projetos pessoais e open source** do Samuel: auto-stack-monitor, project-maia, homelab-network, ASP-Software (Maia), culto-app, SGC, SistemaContabil e o site vetta-hub (tabela acima).
 - **Trybe**: vertical de marketing digital em validação (captação de conteúdo, edição, gestão de tráfego e potencialização de resultados).
-- **Clientes**: site [elaarquitetura.com.br](https://elaarquitetura.com.br/) para a Ela Arch Design (Emmelyn Lopes). Em gestão de tráfego: **R$ 320 mil investidos**, **mais de R$ 1 milhão em faturamento**, **ROAS 11**.
+- **Clientes**: site [elaarquitetura.com.br](https://elaarquitetura.com.br/) para a Ela Arch Design (Emmelyn Lopes). Em gestão de tráfego: **R$ 320 mil investidos** e **mais de R$ 1 milhão em faturamento**.
 
 As capturas de tela acima têm todos os dados mascarados. Números lidos nos painéis administrativos em 22/12/2026; Darkgram e Darktube informados pelo Samuel.
 
