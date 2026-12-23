@@ -1,6 +1,6 @@
 # Vetta Hub ecosystem
 
-[Vetta Hub](https://www.vettahub.com.br/) is a small software house from Bahia, Brazil: **a multidisciplinary team of 8 people led by the founder, Samuel Miranda, plus 3 marketing people from Trybe**, with its own development ecosystem. We design, build and operate the products below end to end, from backend and mobile to infrastructure and deployment.
+[Vetta Hub](https://www.vettahub.com.br/) is a small software house from Bahia, Brazil: **a multidisciplinary team of 8 people that I lead as founder, plus 3 marketing people from Trybe**, with its own development ecosystem. We design, build and operate the products below end to end, from backend and mobile to infrastructure and deployment.
 
 This repository is a public overview. It holds **no product source code**: the code is private and belongs to the products' owners.
 
@@ -18,7 +18,7 @@ A multidisciplinary team of 8 people at Vetta Hub, plus 3 marketing people at Tr
 
 ## Products at a glance
 
-Numbers were read from each product's own admin panel on **December 22, 2026**, except Darkgram and Darktube, which were provided by Samuel Miranda.
+Numbers were read from each product's own admin panel on **December 22, 2026**, except Darkgram and Darktube, whose numbers we report directly.
 
 | Product | What it is | Who it is for | Users | Stage |
 |---|---|---|---|---|
@@ -93,7 +93,7 @@ Numbers were read from each product's own admin panel on **December 22, 2026**, 
 
 **Who it is for.** Instagram creators and marketers.
 
-**Users.** 4,000+ users (source: Samuel Miranda).
+**Users.** 4,000+ users.
 
 **Stack and infrastructure (high level).**
 - Backend: Fastify 5 + TypeScript, PostgreSQL 17 with Prisma, Redis 7, BullMQ queues and scheduled jobs.
@@ -111,7 +111,7 @@ Numbers were read from each product's own admin panel on **December 22, 2026**, 
 
 **Who it is for.** YouTube channel owners.
 
-**Users.** About 20 internal users (source: Samuel Miranda).
+**Users.** About 20 internal users.
 
 **Stack and infrastructure.** Kept private during validation.
 
@@ -179,7 +179,7 @@ We also build internal tools for the commercial team of the ecosystem (sales hub
 
 ## Open-source and personal projects
 
-Public repositories by Samuel Miranda ([@umdevbaiano](https://github.com/umdevbaiano)):
+My public repositories ([@umdevbaiano](https://github.com/umdevbaiano)):
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -226,7 +226,7 @@ All data in the system screenshots is masked or blurred: names, e-mails, handles
 
 ## Traffic management (Vetta Hub / Sideral ADS)
 
-**What it is.** Samuel's paid traffic management work for clients at Vetta Hub / Sideral ADS.
+**What it is.** My paid traffic management work for clients at Vetta Hub / Sideral ADS.
 
 **Results.** **R$ 320k invested in ads** and **more than R$ 1M in revenue**, across 6 clients in direct response, food delivery and architecture.
 
@@ -238,7 +238,7 @@ Vetta Hub's digital marketing vertical, now in validation: content capture, edit
 
 ## Resumo em português
 
-A [Vetta Hub](https://www.vettahub.com.br/) é uma software house baiana com **uma equipe multidisciplinar de 8 pessoas liderada pelo fundador, Samuel Miranda, mais 3 pessoas de marketing na Trybe**, e um ecossistema próprio de desenvolvimento.
+A [Vetta Hub](https://www.vettahub.com.br/) é uma software house baiana com **uma equipe multidisciplinar de 8 pessoas que eu lidero como fundador, mais 3 pessoas de marketing na Trybe**, e um ecossistema próprio de desenvolvimento.
 
 **Equipe** (11 pessoas):
 - Liderança: 1 CEO e CTO.
@@ -252,8 +252,8 @@ Construímos e operamos de ponta a ponta:
 - **App Modo Caverna**: app mobile por assinatura do programa Modo Caverna (cursos, comunidade, desafios e gamificação de hábitos). A conta nasce na compra; o app tem push, assinatura na loja e três idiomas. **32 mil+ usuários cadastrados**, **6,4 mil+ assinantes ativos**, cerca de 2 mil ativos nos últimos 30 dias. Flutter no mobile, API em Fastify + TypeScript com PostgreSQL, Redis e filas, admin em Next.js, tudo em Docker no Coolify. Comercializado e em produção.
 - **Afilia Dark**: hub de afiliados com login único pelo DarkCreator, aulas, vitrine de produtos, materiais, canais e planos Basic e Premium, tudo editável pelo admin. **107 afiliados ativos**. Hono + React, SQLite, Docker, Coolify, Cloudflare. Comercializado e em produção.
 - **DarkSystem**: plataforma de operação de conteúdo de um time de criadores: cronograma, aprovação e publicação automática, métricas pelas APIs oficiais, pontos e ranking, notificações e painéis de vendas por canal. **12 usuários internos**, **12 perfis sociais** com cerca de **2,5 milhões de seguidores** somados. Express + TypeScript, PostgreSQL, Docker, Coolify. Em produção, na operação do nosso próprio time.
-- **Darkgram**: plataforma de conteúdo, educação e crescimento no Instagram: cursos, comunidade com temporadas e missões, lives, marketplace de freelas, benefícios, ferramentas de perfil e carrossel, chats com IA e suporte. **Mais de 4 mil usuários** (fonte: Samuel). Fastify + TypeScript, PostgreSQL, Redis, filas, Next.js, vídeo em plataforma HLS própria. Comercializado e em produção.
-- **Darktube**: agente de postagens automáticas no YouTube (Shorts e posts). Em **fase de desenvolvimento e validação**, em teste com a equipe interna, com cerca de **20 usuários internos**; a meta é validar para depois comercializar (fonte: Samuel).
+- **Darkgram**: plataforma de conteúdo, educação e crescimento no Instagram: cursos, comunidade com temporadas e missões, lives, marketplace de freelas, benefícios, ferramentas de perfil e carrossel, chats com IA e suporte. **Mais de 4 mil usuários**. Fastify + TypeScript, PostgreSQL, Redis, filas, Next.js, vídeo em plataforma HLS própria. Comercializado e em produção.
+- **Darktube**: agente de postagens automáticas no YouTube (Shorts e posts). Em **fase de desenvolvimento e validação**, em teste com a equipe interna, com cerca de **20 usuários internos**; a meta é validar para depois comercializar.
 - **Vexio**: plataforma de vídeo self-hosted para concorrer com a VTurb: hospedagem, player e entrega de vídeos para VSL, cursos e funis, com upload retomável, HLS adaptativo, player embutível, organizações e API keys. Proteção contra cópia e analytics no roadmap. Monorepo TypeScript (Fastify, worker FFmpeg, edge OpenResty, PostgreSQL, filas, storage S3). Em desenvolvimento, por fases.
 - **A Quebra da Matrix**: área de membros com cursos, lives, fórum, mercado de trabalho, programas de mentoria e clube de benefícios. Mesma base do Darkgram (Fastify + TypeScript, PostgreSQL, Redis, Next.js).
 - **Central Caverna**: plataforma web do Modo Caverna para organizar a rotina: metas, tarefas com pomodoro, rituais, anotações, agenda com Google Agenda, refeições, treinos, finanças pessoais, cursos, Desafio Caverna e comunidade. API Fastify + TypeScript, PostgreSQL, Next.js.
@@ -261,18 +261,18 @@ Construímos e operamos de ponta a ponta:
 - **Funis de quiz**: quizzes interativos do Modo Caverna e do Darkgram, mais um construtor visual de quiz. Next.js + TypeScript, testes com Playwright.
 - **Espelho Mágico**: sala interna de compartilhamento de tela, sem login, via WebRTC, feita a partir do Screego (GPL-3.0). Em uso pelo time.
 - **Ferramentas internas**: central comercial e gestão de leads do time de vendas; por lidarem com dados do negócio, ficam fora desta vitrine.
-- **Projetos pessoais e open source** do Samuel: auto-stack-monitor, project-maia, homelab-network, ASP-Software (Maia), culto-app, SGC, SistemaContabil e o site vetta-hub (tabela acima).
+- **Meus projetos pessoais e open source**: auto-stack-monitor, project-maia, homelab-network, ASP-Software (Maia), culto-app, SGC, SistemaContabil e o site vetta-hub (tabela acima).
 - **Trybe**: vertical de marketing digital em validação (captação de conteúdo, edição, gestão de tráfego e impulsionamento de resultados), que nasce da experiência de gestão de tráfego da Vetta Hub / Sideral ADS.
 
 ### Gestão de tráfego (Vetta Hub / Sideral ADS)
 
-**O que é.** Trabalho de gestão de tráfego pago do Samuel para clientes na Vetta Hub / Sideral ADS.
+**O que é.** Meu trabalho de gestão de tráfego pago para clientes na Vetta Hub / Sideral ADS.
 
 **Resultados.** **R$ 320 mil investidos** em anúncios e **mais de R$ 1 milhão em faturamento**, em 6 clientes de direct response, delivery e arquitetura.
 
 **Cliente de tráfego: Ela Arch Design.** O escritório da arquiteta Emmelyn Lopes é cliente de tráfego da Vetta Hub / Sideral ADS. Como extra, a Vetta também desenvolveu o site dela, [elaarquitetura.com.br](https://elaarquitetura.com.br/).
 
-As capturas de tela acima têm todos os dados mascarados. Números lidos nos painéis administrativos em 22/12/2026; Darkgram e Darktube informados pelo Samuel.
+As capturas de tela acima têm todos os dados mascarados. Números lidos nos painéis administrativos em 22/12/2026; os do Darkgram e do Darktube informados por nós.
 
 ## License
 
