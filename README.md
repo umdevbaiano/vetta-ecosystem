@@ -1,6 +1,6 @@
 # Vetta Hub
 
-[Vetta Hub](https://www.vettahub.com.br/) is a small software house from Bahia, Brazil. I founded it and lead a multidisciplinary team of 8, and we work alongside 3 marketing people from Trybe. We design, build and operate the products below ourselves, from backend and mobile to the servers and the deploy.
+[Vetta Hub](https://vetta-hub.vercel.app) is a small software house from Bahia, Brazil. I founded it and lead a multidisciplinary team of 8, and we work alongside 3 marketing people from Trybe. We design, build and operate the products below ourselves, from backend and mobile to the servers and the deploy.
 
 There is no product source code here. The code is private and belongs to each product's owner; this repository is only the public overview.
 
@@ -163,7 +163,7 @@ Trybe is Vetta Hub's digital marketing vertical, and it's still being validated.
 
 ## Resumo em português
 
-A [Vetta Hub](https://www.vettahub.com.br/) é uma software house baiana com um ecossistema próprio de desenvolvimento. Eu fundei a empresa e lidero uma equipe multidisciplinar de 8 pessoas, e trabalhamos junto com mais 3 pessoas de marketing da Trybe.
+A [Vetta Hub](https://vetta-hub.vercel.app) é uma software house baiana com um ecossistema próprio de desenvolvimento. Eu fundei a empresa e lidero uma equipe multidisciplinar de 8 pessoas, e trabalhamos junto com mais 3 pessoas de marketing da Trybe.
 
 Somos 11 no total. Na liderança estou eu, como CEO e CTO. A engenharia tem 1 Tech Lead, 2 devs plenos, 1 pessoa de infraestrutura e 1 de QA. Temos 1 designer de UX/UI e front-end e 1 assistente administrativo no financeiro. Na Trybe, que é um time compartilhado, ficam 1 copywriter, 1 filmmaker e 1 gestor de tráfego.
 
