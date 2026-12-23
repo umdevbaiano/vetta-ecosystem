@@ -198,19 +198,9 @@ A self-hosted video platform (upload, adaptive HLS, embeddable player and dashbo
 
 ```mermaid
 flowchart LR
-    V[Vetta Hub team] --> MC[Modo Caverna app]
-    V --> AD[Afilia Dark]
-    V --> DS[DarkSystem]
-    V --> DG[Darkgram]
-    V --> DT[Darktube]
-    V --> VE[Vexio]
-    V --> QM[A Quebra da Matrix]
-    V --> CC[Central Caverna]
-    V --> T[Trybe]
-    AD -- SSO --> DC[DarkCreator tools]
-    DG --> VX[Self-hosted video platform]
-    MC & AD & DS --> C[Coolify + Docker]
-    C --> CF[Cloudflare]
+    V[Vetta Hub] --> P["Digital products<br/>Modo Caverna app · Afilia Dark · DarkSystem<br/>Darkgram · Darktube · Vexio<br/>A Quebra da Matrix · Central Caverna"]
+    V --> T["Trybe<br/>(marketing)"]
+    P --> I["Infrastructure<br/>Coolify + Docker + Cloudflare"]
 ```
 
 ## Screenshots
