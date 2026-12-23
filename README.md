@@ -189,12 +189,7 @@ My public repositories ([@umdevbaiano](https://github.com/umdevbaiano)):
 | [ASP-Software](https://github.com/umdevbaiano/ASP-Software) | Maia, a personal AI agent that acts on the PC, Google Calendar, web search and local files through function calling | Python, Gemini |
 | [culto-app](https://github.com/umdevbaiano/culto-app) | Church service management with WhatsApp automation: member sign-up by QR code, scheduled messages, attendance history and statistics | Python, Docker |
 | [SGC](https://github.com/umdevbaiano/SGC) | Club management system (members and finances) with a REST backend and a native Flutter frontend | Dart, Flutter |
-| [SistemaContabil](https://github.com/umdevbaiano/SistemaContabil) | Console calculator for Brazilian business taxes: MEI, Simples Nacional, Lucro Presumido and Lucro Real | Java |
 | [vetta-hub](https://github.com/umdevbaiano/vetta-hub) | The Vetta Hub corporate website | Next.js, Node.js, PostgreSQL |
-
-## Shared building blocks
-
-A self-hosted video platform (upload, adaptive HLS, embeddable player and dashboard), Docker-based deployments on Coolify, and Cloudflare for DNS and edge protection.
 
 ## Screenshots
 
@@ -244,7 +239,7 @@ Construímos e operamos de ponta a ponta:
 - **Funis de quiz**: quizzes interativos do Modo Caverna e do Darkgram, mais um construtor visual de quiz. Next.js + TypeScript, testes com Playwright.
 - **Espelho Mágico**: sala interna de compartilhamento de tela, sem login, via WebRTC, feita a partir do Screego (GPL-3.0). Em uso pelo time.
 - **Ferramentas internas**: central comercial e gestão de leads do time de vendas; por lidarem com dados do negócio, ficam fora desta vitrine.
-- **Meus projetos pessoais e open source**: auto-stack-monitor, project-maia, homelab-network, ASP-Software (Maia), culto-app, SGC, SistemaContabil e o site vetta-hub (tabela acima).
+- **Meus projetos pessoais e open source**: auto-stack-monitor, project-maia, homelab-network, ASP-Software (Maia), culto-app, SGC e o site vetta-hub (tabela acima).
 - **Trybe**: vertical de marketing digital em validação (captação de conteúdo, edição, gestão de tráfego e impulsionamento de resultados), que nasce da experiência de gestão de tráfego da Vetta Hub / Sideral ADS.
 
 ### Gestão de tráfego (Vetta Hub / Sideral ADS)
